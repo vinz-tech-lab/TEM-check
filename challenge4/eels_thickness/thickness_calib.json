@@ -1,0 +1,128 @@
+[
+ {
+  "case": "nominal",
+  "t_over_lambda": 0.36120117274083585,
+  "sd": 4.494920862426003e-05,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "camLCal 1.10",
+  "t_over_lambda": 0.36112373470373466,
+  "sd": 0.00021955560604107574,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "camLCal 0.90",
+  "t_over_lambda": 0.36146246381975117,
+  "sd": 0.0001877503042335383,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "magCal 0.95",
+  "t_over_lambda": 0.3610402382332773,
+  "sd": 7.678573378979363e-05,
+  "meta": 0.3573,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "dE 1.2 eV",
+  "t_over_lambda": 0.36319877277059065,
+  "sd": 0.00011476176521344623,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "CsUnc 2.5",
+  "t_over_lambda": 0.36111675851816316,
+  "sd": 0.0001857665063289496,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "sourceSize 1.5",
+  "t_over_lambda": 0.3613373327240173,
+  "sd": 0.0003526514774316599,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "convTEM 0.5",
+  "t_over_lambda": 0.36194593099865735,
+  "sd": 7.961624222053929e-05,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 22
+ },
+ {
+  "case": "convergence 5 mrad",
+  "t_over_lambda": 0.3610392284903439,
+  "sd": 0.00012927151162514937,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 5
+ },
+ {
+  "case": "convergence 10 mrad",
+  "t_over_lambda": 0.3614022406026738,
+  "sd": 0.00014034006395930134,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 10
+ },
+ {
+  "case": "convergence 30 mrad",
+  "t_over_lambda": 0.3616383497323609,
+  "sd": 9.367568306897976e-05,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 30
+ },
+ {
+  "case": "convergence 40 mrad",
+  "t_over_lambda": 0.3613574848695609,
+  "sd": 0.00020037309323647692,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 20,
+  "alpha": 40
+ },
+ {
+  "case": "beta 10 mrad",
+  "t_over_lambda": 0.3215651050914539,
+  "sd": 0.00022420045298538976,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 10,
+  "alpha": 22
+ },
+ {
+  "case": "beta 40 mrad",
+  "t_over_lambda": 0.4008041062210138,
+  "sd": 7.877930362362358e-05,
+  "meta": 0.3575,
+  "sat": 0,
+  "beta": 40,
+  "alpha": 22
+ }
+]

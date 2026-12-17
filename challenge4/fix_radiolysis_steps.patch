@@ -1,0 +1,11 @@
+--- a/js/sim.js	2026-12-15 14:20:54.636989797 -0500
++++ b/js/sim.js	2026-12-16 17:03:30.306508559 -0500
+@@ -1587,7 +1587,7 @@
+     this.doseAcc = (this.doseAcc || 0) + S.dose * 0.5 * dt * S.speed;
+     // too hot: the framework or the protein decomposes even without the beam (expressed as equivalent dose)
+     if (spec.thermalLimit && this.temp() > spec.thermalLimit) this.doseAcc += this.critDose() * 0.08 * Math.exp((this.temp() - spec.thermalLimit) / 40) * dt * S.speed;
+-    const q = 1 - Math.exp(-this.doseAcc / this.critDose()), qs = Math.round(q * 40) / 40;
++    const q = 1 - Math.exp(-this.doseAcc / this.critDose()), qs = live ? Math.round(q * 40) / 40 : Math.round(q * 4000) / 4000; // scripts: near-continuous damage
+     // live, refresh at most ~3× a second, and never spend more than about a third of the time recomputing the
+     // projected specimen (the expensive part, e.g. ~0.3 s for proteins in ice). Scripts follow simulated time
+     // only, so the same settings give the same damage on any machine.
