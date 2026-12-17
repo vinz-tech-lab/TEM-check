@@ -1,0 +1,69 @@
+{
+ "dose": 280,
+ "sigma_clean_px": 4.234112951062155,
+ "results": {
+  "none": {
+   "pos_rms_px": 0.358648809982002,
+   "sigma_bias_px": -0.022744613634546162,
+   "sigma_bias_A": -0.002830322563267546,
+   "slab_err_rms_pct": 0.012039831399563054,
+   "strain_amp_pct": 0.9683561533763624
+  },
+  "Gaussian 1 px": {
+   "pos_rms_px": 0.35725143541241483,
+   "sigma_bias_px": 0.09679644368190576,
+   "sigma_bias_A": 0.012045276433310614,
+   "slab_err_rms_pct": 0.012186535588130928,
+   "strain_amp_pct": 0.9700783823091699
+  },
+  "Wiener 5x5": {
+   "pos_rms_px": 0.3587235387383081,
+   "sigma_bias_px": 0.5664248817689428,
+   "sigma_bias_A": 0.07048548500431714,
+   "slab_err_rms_pct": 0.012293918941908373,
+   "strain_amp_pct": 0.969800004664948
+  },
+  "band-limit 1.75/A (probe cutoff)": {
+   "pos_rms_px": 0.3581186577092144,
+   "sigma_bias_px": -0.02366565060090764,
+   "sigma_bias_A": -0.0029449357085766814,
+   "slab_err_rms_pct": 0.01270481939737044,
+   "strain_amp_pct": 0.9689761390307339
+  },
+  "wavelet BayesShrink (Anscombe)": {
+   "pos_rms_px": 0.3632736919978578,
+   "sigma_bias_px": 0.08183921964784169,
+   "sigma_bias_A": 0.010184010757504207,
+   "slab_err_rms_pct": 0.03822671541200238,
+   "strain_amp_pct": 0.9916512369735011
+  },
+  "total variation (Anscombe)": {
+   "pos_rms_px": 0.3587268554617819,
+   "sigma_bias_px": 0.0793128443708877,
+   "sigma_bias_A": 0.00986963052381303,
+   "slab_err_rms_pct": 0.012214093236359854,
+   "strain_amp_pct": 0.9686426243072846
+  },
+  "non-local means (Anscombe)": {
+   "pos_rms_px": 0.35860654620842675,
+   "sigma_bias_px": 0.07368598409260052,
+   "sigma_bias_A": 0.009169428275409003,
+   "slab_err_rms_pct": 0.01233002698464497,
+   "strain_amp_pct": 0.9686137131267117
+  },
+  "BM3D (Anscombe)": {
+   "pos_rms_px": 0.3578448929553069,
+   "sigma_bias_px": -0.021468078124895484,
+   "sigma_bias_A": -0.0026714714474020797,
+   "slab_err_rms_pct": 0.012458788404462351,
+   "strain_amp_pct": 0.9683688378995938
+  },
+  "Bragg (periodic) mask": {
+   "pos_rms_px": 0.5464166444748312,
+   "sigma_bias_px": 0.2055505176052641,
+   "sigma_bias_A": 0.02557855135362076,
+   "slab_err_rms_pct": 0.8953390729875185,
+   "strain_amp_pct": 1.221945315663718
+  }
+ }
+}
